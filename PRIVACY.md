@@ -13,9 +13,11 @@ Dalında, kendi WISECP kurulumunuzun içinde çalışan bir modüldür. Bu sayfa
 
 ## Bilgiler Nereye Gider
 
-Hiçbir yere. Dalında ağa istek göndermez.
+Kayıtlarınız hiçbir yere gitmez.
 
-Dalında geliştiriciye veya üçüncü bir tarafa bilgi göndermez. İçinde analiz, izleme, reklam veya uzaktan yüklenen kod yoktur. Yazı tipini de kendi içinden yükler.
+Günde bir kez ve **Şimdi Yenile**’ye basınca, yeni sürüm çıkıp çıkmadığına GitHub’dan bakar. Bu istekte sizinle veya müşterilerinizle ilgili bilgi bulunmaz. GitHub yalnızca sunucunuzun IP adresini görür.
+
+Dalında geliştiriciye bilgi göndermez. İçinde analiz, izleme, reklam veya uzaktan yüklenen kod yoktur. Yazı tipini de kendi içinden yükler.
 
 ## İzinler
 
