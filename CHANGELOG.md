@@ -8,3 +8,8 @@
 - Arama, yazışma, söz ve kayıp kaydı, not ve kimin yazdığı.
 - Bu ay yenilenen ve kaybedilen hizmetler.
 - Türkçe ve İngilizce, açık ve koyu görünüm.
+
+### Düzeltme, 25 Aralık 2026
+
+- Bilgiler henüz hazırlanmadıysa liste bunu açıkça söyler.
+- WISECP’nin zamanlanmış görevleri durduysa modül sizi uyarır.
